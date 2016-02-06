@@ -15,7 +15,7 @@
 
 2. 数据库迁移定义缺失
 
-  user 表中缺少字段 password_reset_token，在访问用户详情页面时，会报错：`Getting unknown property: common\models\User::password_reset_token`
+  user 表中缺少字段 password_reset_token，在访问用户详情页面时，会报错：`Getting unknown property: common\models\User::password_reset_token`。需要去掉backend/views/user/view.php中的 password_reset_token列
 
 ## 学到的
 
