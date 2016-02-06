@@ -1,4 +1,4 @@
-记录在使用 yii2-starter-kit 中遇到的问题。
+记录在使用 yii2-starter-kit 中遇到的问题、注意点及经验。
 
 ## 遇到的问题备忘
 
@@ -16,6 +16,11 @@
 2. 数据库迁移定义缺失
 
   user 表中缺少字段 password_reset_token，在访问用户详情页面时，会报错：`Getting unknown property: common\models\User::password_reset_token`。需要去掉backend/views/user/view.php中的 password_reset_token列
+
+## 需注意
+
+1. 时区设置: `common/config/base.php` 中设置 `timeZone: Asia/Shanghai`
+
 
 ## 学到的
 
