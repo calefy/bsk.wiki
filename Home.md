@@ -26,6 +26,10 @@
 /Users/calefy/workspace/projects/bsk2/frontend/modules/user/controllers/DefaultController.php (78)
   ```
 
+4. common/messages/zh/common.php 翻译错误
+
+  Gender =》姓名，修改为“性别”
+
 ## 需注意
 
 1. 时区设置: `common/config/base.php` 中设置 `timeZone: Asia/Shanghai`
