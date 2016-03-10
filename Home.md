@@ -17,6 +17,8 @@
 
   user 表中缺少字段 password_reset_token，在访问用户详情页面时，会报错：`Getting unknown property: common\models\User::password_reset_token`。需要去掉backend/views/user/view.php中的 password_reset_token列
 
+  *已修复 [#369](https://github.com/trntv/yii2-starter-kit/issues/369)*
+
 3. trntv\filekit\widget\Upload 使用翻译时写死了语言为 en 导致报错
 
   ```
